@@ -16,7 +16,7 @@ function Home() {
           create beautiful and user-friendly digital experiences.
         </p>
         <a href="#projects" className="portfolio-btn">
-          View Portfolio <span>↗</span>
+          View Projects <span>↗</span>
         </a>
       </div>
       
